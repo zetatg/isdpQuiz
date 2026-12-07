@@ -4,162 +4,162 @@ Every term, definition, fact and figure label from each lecture (text and every 
 Total: 1282 terms checked, 0 missing.
 Question numbers match the batch played with Order = "In order".
 
-## Лек 1 — 93 terms, 63 questions
+## Lec 1 — 93 terms, 63 questions
 
 | Term | Question |
 |---|---|
-| Определение ИБ (комплекс мер от неавторизованного доступа, разрушения, модификации, раскрытия, задержек) | Q1 |
-| ИБ — непрерывный процесс | Q2 |
-| Каналы утечки и слабые места | Q2 |
-| Комплексный подход к ИБ | Q55 |
-| Технические меры (аппаратные и программные от атак, ПО) | Q3 |
-| Правовые меры (законы, приказы) | Q4 |
-| Цели ИБ: конфиденциальность (не станут доступными неуполномоченным) | Q56 |
-| Цели ИБ: целостность (неизменность при передаче/хранении) | Q57 |
-| Цели ИБ: доступность (получение по требованию уполномоченных) | Q56 |
-| Цели ИБ: учёт всех процессов | Q5 |
-| CIA / триада | Q7 |
-| Определение конфиденциальности | Q8 |
-| Определение целостности | Q9 |
-| Определение доступности | Q10 |
-| Точки приложения: аппаратное, ПО, связь | Q11 |
-| Механизмы: физический уровень, персонал, организационный | Q12 |
-| Угроза безопасности КС (определение) | Q13 |
-| Угрозы: уничтожение, утечка, искажение, блокирование | Q14 |
+| Definition of IS (set of measures against unauthorized access, destruction, modification, disclosure, delays) | Q1 |
+| IS is a continuous process | Q2 |
+| Leakage channels and weak points | Q2 |
+| Comprehensive approach to IS | Q55 |
+| Technical measures (hardware and software against attacks, software) | Q3 |
+| Legal measures (laws, orders) | Q4 |
+| IS goals: confidentiality (not available to unauthorized parties) | Q56 |
+| IS goals: integrity (unchanged in transit/storage) | Q57 |
+| IS goals: availability (obtainable on demand by authorized parties) | Q56 |
+| IS goals: accounting of all processes | Q5 |
+| CIA / triad | Q7 |
+| Definition of confidentiality | Q8 |
+| Definition of integrity | Q9 |
+| Definition of availability | Q10 |
+| Points of application: hardware, software, communications | Q11 |
+| Mechanisms: physical level, personnel, organizational | Q12 |
+| Computer system security threat (definition) | Q13 |
+| Threats: destruction, leakage, distortion, blocking | Q14 |
 | NCSA 1998 | Q15 |
-| NCSA: сбои оборудования | Q16 |
-| NCSA: неумелые действия персонала | Q16 |
-| NCSA: вредительские действия сотрудников | Q16 |
-| NCSA: внешние атаки по сети | Q16 |
-| NCSA: вирусы | Q2 |
-| NCSA: проценты 43/26/15/8/5 | Q25 |
-| Объект защиты информации (определение) | Q17 |
-| Объекты: владельцы и пользователи | Q18 |
-| Объекты: носители и средства обработки | Q18 |
-| Объекты: системы связи и информатизации | Q18 |
-| Объекты: объекты органов управления | Q18 |
-| Виды угроз: технологические | Q19 |
-| Виды угроз: организационные | Q1 |
-| Виды угроз: форс-мажор | Q21 |
-| Виды угроз: отказ оборудования и систем жизнеобеспечения | Q21 |
-| Виды угроз: программные (логические) | Q20 |
-| Виды угроз: локальный / удалённый нарушитель | Q22 |
-| Виды угроз: физическое/психологическое воздействие на персонал | Q23 |
-| Виды угроз: действия персонала — шпионаж, неумышленные действия | Q21 |
-| Политика безопасности (определение) | Q1 |
-| Организационная защита: режим и охрана | Q32 |
-| Организационная защита: работа с сотрудниками | Q32 |
-| Организационная защита: работа с документами | Q32 |
-| Организационная защита: использование технических средств | Q59 |
-| Организационная защита: анализ угроз | Q32 |
-| Организационная защита: систематический контроль | Q59 |
-| Периметр: охранная и пожарная сигнализация | Q33 |
-| Периметр: цифровое видеонаблюдение | Q4 |
-| Периметр: СКУД | Q33 |
-| Тех. каналы: экранированный кабель | Q34 |
-| Тех. каналы: ВЧ фильтры | Q34 |
-| Тех. каналы: экранированные помещения «капсулы» | Q34 |
-| Тех. каналы: экранированное оборудование | Q60 |
-| Тех. каналы: активное зашумление | Q34 |
-| Тех. каналы: контролируемые зоны | Q34 |
-| Аппаратные: регистры реквизитов | Q35 |
-| Аппаратные: измерение индивидуальных характеристик | Q35 |
-| Аппаратные: схемы прерывания передачи | Q61 |
-| Аппаратные: устройства шифрования | Q35 |
-| ИБП / резервирование нагрузки / генераторы | Q36 |
-| Программные: средства авторизации | Q37 |
-| Программные: мандатное управление | Q37 |
-| Программные: избирательное управление | Q37 |
-| Программные: ролевое управление | Q37 |
-| Журналирование = аудит | Q35 |
-| CASE-системы (анализ и моделирование потоков) | Q62 |
+| NCSA: equipment failures | Q16 |
+| NCSA: unskilled staff actions | Q16 |
+| NCSA: malicious employee actions | Q16 |
+| NCSA: external network attacks | Q16 |
+| NCSA: viruses | Q2 |
+| NCSA: percentages 43/26/15/8/5 | Q25 |
+| Object of information protection (definition) | Q17 |
+| Objects: owners and users | Q18 |
+| Objects: media and processing tools | Q18 |
+| Objects: communication and informatization systems | Q18 |
+| Objects: objects of governing bodies | Q18 |
+| Threat types: technological | Q19 |
+| Threat types: organizational | Q1 |
+| Threat types: force majeure | Q21 |
+| Threat types: failure of equipment and life-support systems | Q21 |
+| Threat types: software (logical) | Q20 |
+| Threat types: local / remote intruder | Q22 |
+| Threat types: physical/psychological pressure on staff | Q23 |
+| Threat types: staff actions — espionage, unintentional actions | Q21 |
+| Security policy (definition) | Q1 |
+| Organizational protection: regime and guarding | Q32 |
+| Organizational protection: work with employees | Q32 |
+| Organizational protection: work with documents | Q32 |
+| Organizational protection: use of technical means | Q59 |
+| Organizational protection: threat analysis | Q32 |
+| Organizational protection: systematic control | Q59 |
+| Perimeter: security and fire alarm | Q33 |
+| Perimeter: digital video surveillance | Q4 |
+| Perimeter: access control system (ACS) | Q33 |
+| Technical channels: shielded cable | Q34 |
+| Technical channels: HF filters | Q34 |
+| Technical channels: shielded "capsule" rooms | Q34 |
+| Technical channels: shielded equipment | Q60 |
+| Technical channels: active noise generation | Q34 |
+| Technical channels: controlled zones | Q34 |
+| Hardware: credential registers | Q35 |
+| Hardware: measuring individual characteristics | Q35 |
+| Hardware: transmission interrupt circuits | Q61 |
+| Hardware: encryption devices | Q35 |
+| UPS / load redundancy / generators | Q36 |
+| Software: authorization tools | Q37 |
+| Software: mandatory access control | Q37 |
+| Software: discretionary access control | Q37 |
+| Software: role-based access control | Q37 |
+| Logging = audit | Q35 |
+| CASE systems (flow analysis and modeling) | Q62 |
 | IDS/IPS | Q39 |
 | DLP | Q7 |
-| Анализаторы протоколов | Q39 |
-| Межсетевые экраны | Q36 |
-| Криптосредства: шифрование, цифровая подпись | Q40 |
-| Резервное копирование | Q33 |
-| Аутентификация: пароль, ключ, сертификат, биометрия | Q41 |
-| Мониторинговый программный продукт (инструментальные средства анализа) | Q63 |
-| Антивирусы: детекторы | Q42 |
-| Антивирусы: эвристический анализ | Q42 |
-| Антивирусы: фильтры | Q34 |
-| Антивирусы: доктора / фаги | Q42 |
-| Антивирусы: ревизоры | Q34 |
-| Антивирусы: сторожа | Q43 |
-| Антивирусы: вакцины / иммунизаторы | Q44 |
-| Недостатки антивирусов: нет полной защиты | Q47 |
-| Недостатки: ресурсы | Q47 |
-| Недостатки: ложные срабатывания | Q47 |
-| Недостатки: трафик | Q47 |
-| Недостатки: зашифрованные/упакованные вирусы | Q47 |
-| Принцип системности | Q48 |
-| Принцип комплексности | Q48 |
-| Принцип непрерывности | Q49 |
-| Разумная достаточность | Q49 |
-| Гибкость системы защиты | Q51 |
-| Открытость механизмов защиты | Q52 |
-| Простота применения | Q53 |
-| Компромисс затрат, регуляторов и риска | Q54 |
+| Protocol analyzers | Q39 |
+| Firewalls | Q36 |
+| Crypto tools: encryption, digital signature | Q40 |
+| Backup | Q33 |
+| Authentication: password, key, certificate, biometrics | Q41 |
+| Monitoring software (analysis tools) | Q63 |
+| Antivirus: detectors | Q42 |
+| Antivirus: heuristic analysis | Q42 |
+| Antivirus: filters | Q34 |
+| Antivirus: doctors / phages | Q42 |
+| Antivirus: auditors | Q34 |
+| Antivirus: watchdogs | Q43 |
+| Antivirus: vaccines / immunizers | Q44 |
+| Antivirus drawbacks: no complete protection | Q47 |
+| Drawbacks: resources | Q47 |
+| Drawbacks: false positives | Q47 |
+| Drawbacks: traffic | Q47 |
+| Drawbacks: encrypted/packed viruses | Q47 |
+| Principle of systematicity | Q48 |
+| Principle of comprehensiveness | Q48 |
+| Principle of continuity | Q49 |
+| Reasonable sufficiency | Q49 |
+| Flexibility of the protection system | Q51 |
+| Openness of protection mechanisms | Q52 |
+| Ease of use | Q53 |
+| Trade-off between costs, regulators and risk | Q54 |
 
-## Лек 2 — 63 terms, 45 questions
+## Lec 2 — 63 terms, 45 questions
 
 | Term | Question |
 |---|---|
-| Определение ИБ / InfoSec | Q1 |
-| Не зависит от формы данных | Q2 |
-| Основная задача ИБ (сбалансированная защита) | Q3 |
-| Объекты опасного воздействия | Q4 |
-| Субъекты ИБ | Q5 |
-| Средства обеспечения ИБ | Q6 |
-| Принципы ИБ: законность | Q7 |
-| Принципы: баланс интересов | Q7 |
-| Принципы: интеграция с международными системами | Q7 |
-| Принципы: экономическая эффективность | Q7 |
-| Рисунок «Системное понимание ИБ» — источники опасности | Q6 |
-| Рисунок — направленность опасных потоков | Q36 |
-| Рисунок — принципы обеспечения ИБ | Q36 |
-| Объекты защиты информации | Q37 |
-| Субъекты информационных отношений: юрлица | Q8 |
-| Субъекты: государство | Q8 |
-| Субъекты: граждане | Q8 |
-| Уязвим | Q9 |
-| Подвержен ущербу | Q9 |
-| Заинтересован в ИБ | Q9 |
-| Модели безопасности (суть) | Q10 |
-| Зальцер и Шредер 1975 | Q11 |
-| «Защита информации в компьютерных системах» | Q38 |
-| Конфиденциальность — классификация по ущербу | Q39 |
-| Триада: защита коммерческой тайны | Q40 |
-| Триада: клиентские данные | Q40 |
-| Триада: интеллектуальная собственность | Q40 |
-| Триада: секреты производства | Q40 |
-| Триада: биллинг | Q41 |
-| Триада: данные о транзакциях | Q41 |
-| Триада: финансовая отчётность | Q41 |
-| Триада: корпоративный веб-сайт | Q40 |
-| Триада: дистанционное банковское обслуживание | Q42 |
-| Триада: почта | Q41 |
-| Целостность (определение) | Q13 |
-| Целостность — права доступа к файлам, контроль доступа | Q43 |
-| Доступность: обслуживание, ремонт | Q14 |
-| Доступность: обновления, пропускная способность | Q14 |
-| Доступность: избыточность, RAID, кластеры | Q14 |
-| Неотказуемость | Q16 |
-| ФСБ: учётность / подконтрольность | Q17 |
-| ФСБ: аутентичность / достоверность | Q17 |
-| ФСБ: адекватность | Q17 |
-| МакКамбер 1991 | Q18 |
-| ОЭСР 1992, 9 принципов | Q19 |
-| Принципы ОЭСР по названиям | Q44 |
-| Гексада Паркера | Q20 |
+| Definition of IS / InfoSec | Q1 |
+| Does not depend on the form of data | Q2 |
+| Main IS task (balanced protection) | Q3 |
+| Objects of harmful impact | Q4 |
+| IS subjects | Q5 |
+| IS tools | Q6 |
+| IS principles: legality | Q7 |
+| Principles: balance of interests | Q7 |
+| Principles: integration with international systems | Q7 |
+| Principles: economic efficiency | Q7 |
+| Figure "Systemic understanding of IS" — sources of danger | Q6 |
+| Figure — direction of harmful flows | Q36 |
+| Figure — principles of ensuring IS | Q36 |
+| Objects of information protection | Q37 |
+| Subjects of information relations: legal entities | Q8 |
+| Subjects: the state | Q8 |
+| Subjects: citizens | Q8 |
+| Vulnerable | Q9 |
+| Susceptible to damage | Q9 |
+| Interested in IS | Q9 |
+| Security models (essence) | Q10 |
+| Saltzer and Schroeder 1975 | Q11 |
+| "The Protection of Information in Computer Systems" | Q38 |
+| Confidentiality — classification by damage | Q39 |
+| Triad: protecting trade secrets | Q40 |
+| Triad: customer data | Q40 |
+| Triad: intellectual property | Q40 |
+| Triad: production secrets | Q40 |
+| Triad: billing | Q41 |
+| Triad: transaction data | Q41 |
+| Triad: financial reporting | Q41 |
+| Triad: corporate website | Q40 |
+| Triad: remote banking | Q42 |
+| Triad: email | Q41 |
+| Integrity (definition) | Q13 |
+| Integrity — file access rights, access control | Q43 |
+| Availability: maintenance, repair | Q14 |
+| Availability: updates, bandwidth | Q14 |
+| Availability: redundancy, RAID, clusters | Q14 |
+| Non-repudiation | Q16 |
+| FSB: accountability / controllability | Q17 |
+| FSB: authenticity / reliability | Q17 |
+| FSB: adequacy | Q17 |
+| McCumber 1991 | Q18 |
+| OECD 1992, 9 principles | Q19 |
+| OECD principles by name | Q44 |
+| Parkerian hexad | Q20 |
 | Fighting Computer Crime 1998 | Q22 |
-| Владение/контроль | Q21 |
-| Аутентичность (определение) | Q23 |
-| Аутентичность — аналог неотказуемости | Q45 |
-| Полезность (определение) | Q27 |
-| Пример конверта | Q25 |
-| Пример забытого ключа диска | Q26 |
+| Possession/control | Q21 |
+| Authenticity (definition) | Q23 |
+| Authenticity — analogue of non-repudiation | Q45 |
+| Utility (definition) | Q27 |
+| Envelope example | Q25 |
+| Forgotten disk key example | Q26 |
 | STRIDE | Q28 |
 | Spoofing | Q29 |
 | Tampering | Q30 |
@@ -167,102 +167,102 @@ Question numbers match the batch played with Order = "In order".
 | Information disclosure | Q31 |
 | Denial of service | Q32 |
 | Elevation of privilege | Q34 |
-| Microsoft использует STRIDE | Q28 |
-| Большие данные и КЦД | Q35 |
+| Microsoft uses STRIDE | Q28 |
+| Big data and CIA | Q35 |
 
-## Лек 3 — 37 terms, 28 questions
-
-| Term | Question |
-|---|---|
-| Цели: техногенные угрозы | Q2 |
-| Цели: стихийные явления | Q3 |
-| Цели: халатность / квалификация | Q3 |
-| Цели: любопытство / самоутверждение | Q2 |
-| Цели: целенаправленные нарушители | Q2 |
-| Организационные меры в широком смысле | Q5 |
-| Пропускной режим | Q8 |
-| Организация защиты информации (определение) | Q1 |
-| Законодательные / административные / орг-технические / морально-этические | Q6 |
-| Криптографические меры (определение) | Q7 |
-| Шифрование, хэш, ЭЦП | Q8 |
-| Меры технической защиты | Q9 |
-| Стеганографические меры | Q10 |
-| Программно-технические меры | Q10 |
-| Изъян классификации программно-технических мер | Q11 |
-| Две классификации: по принципу действия | Q11 |
-| Классификация по способам осуществления | Q25 |
-| Законодательные меры (акты правительства) | Q13 |
-| Морально-этические (пример с банком) | Q14 |
-| Административные меры | Q15 |
-| Организационно-технические меры | Q16 |
-| Задачи орг. мер: регламент персонала | Q17 |
-| Задачи орг. мер: доступ иных субъектов | Q17 |
-| Задачи орг. мер: контроль регламентов | Q17 |
-| Орг. меры — слабый уровень | Q18 |
-| Резервное копирование в другой организации | Q19 |
-| Недостаточны против внутреннего нарушителя | Q20 |
-| Недостаточны против программных сбоев | Q20 |
-| Организационная защита (определение) | Q21 |
-| Режим и охрана | Q22 |
-| Работа с сотрудниками | Q23 |
-| Работа с документами | Q24 |
-| Использование технических средств (орг. меры) | Q26 |
-| Анализ внутренних/внешних угроз (орг. меры) | Q26 |
-| Систематический контроль (орг. меры) | Q26 |
-| Информационно-аналитическая деятельность | Q27 |
-| Специфичность орг. мероприятий для организации | Q28 |
-
-## Лек 4 — 75 terms, 56 questions
+## Lec 3 — 37 terms, 28 questions
 
 | Term | Question |
 |---|---|
-| Технико-математические аспекты | Q1 |
-| Условие: фиксация подписей изготовителей | Q2 |
-| Условие: фиксация ознакомившихся | Q34 |
-| Условие: фиксация НСД | Q2 |
-| Условие: незаметное изменение невозможно | Q2 |
-| Условие: криптография | Q2 |
-| Базовые законы определяют понятия, объекты, цели | Q35 |
-| Нормативная база — необходимое условие | Q3 |
-| Концепция ИБ РК основания | Q4 |
-| Закон о гос. секретах | Q36 |
-| Закон о борьбе с терроризмом | Q8 |
-| Закон об ЭЦП | Q4 |
-| Закон о противодействии экстремизму | Q8 |
-| Указ № 163 (2006) | Q5 |
-| Концепция — основа единой гос. политики | Q37 |
-| Гос. политика открытая | Q6 |
-| Право свободно создавать, искать, получать информацию | Q38 |
-| Политические факторы | Q8 |
-| Становление казахстанской государственности | Q39 |
-| Внутриполитические кризисы | Q9 |
-| Военно-политические объединения | Q39 |
-| Сотрудничество с зарубежными странами в реформах | Q39 |
-| Экономические факторы | Q9 |
-| Расширяющаяся кооперация по инфраструктуре | Q40 |
-| Коммуникационная глобализация | Q9 |
-| Отставание в ИТ | Q9 |
-| Орг-тех факторы | Q8 |
-| Рост информации по открытым каналам | Q10 |
-| Цели ИБ РК | Q11 |
-| Задачи: совершенствование законодательства | Q12 |
-| Задачи: прогнозирование угроз | Q12 |
-| Задачи: разведдоступность | Q41 |
-| Задачи: гос. политика | Q41 |
-| Задачи: правовое регулирование и координация | Q41 |
-| Задачи: развитие системы ИБ | Q41 |
-| Задачи: участие в глобальных сетях | Q41 |
-| Задачи: противодействие техразведкам | Q12 |
-| Закон 418-V | Q5 |
-| Указ 174 | Q5 |
-| Постановление 407 | Q5 |
-| Киберщит | Q14 |
-| Третья модернизация | Q16 |
-| Казахстан-2050 | Q17 |
-| Направления киберщита | Q18 |
-| Мониторинг, реагирование на инциденты, ЧС | Q42 |
-| ISO/IEC 27000 серия | Q19 |
-| СМИБ | Q20 |
+| Goals: man-made threats | Q2 |
+| Goals: natural phenomena | Q3 |
+| Goals: negligence / qualification | Q3 |
+| Goals: curiosity / self-assertion | Q2 |
+| Goals: targeted intruders | Q2 |
+| Organizational measures in the broad sense | Q5 |
+| Access (pass) regime | Q8 |
+| Organization of information protection (definition) | Q1 |
+| Legislative / administrative / organizational-technical / moral-ethical | Q6 |
+| Cryptographic measures (definition) | Q7 |
+| Encryption, hash, digital signature | Q8 |
+| Technical protection measures | Q9 |
+| Steganographic measures | Q10 |
+| Software-technical measures | Q10 |
+| Flaw in the classification of software-technical measures | Q11 |
+| Two classifications: by operating principle | Q11 |
+| Classification by method of implementation | Q25 |
+| Legislative measures (government acts) | Q13 |
+| Moral-ethical (bank example) | Q14 |
+| Administrative measures | Q15 |
+| Organizational-technical measures | Q16 |
+| Tasks of org. measures: staff regulations | Q17 |
+| Tasks of org. measures: access by other subjects | Q17 |
+| Tasks of org. measures: control of regulations | Q17 |
+| Org. measures — a weak level | Q18 |
+| Backup at another organization | Q19 |
+| Insufficient against an insider | Q20 |
+| Insufficient against software failures | Q20 |
+| Organizational protection (definition) | Q21 |
+| Regime and guarding | Q22 |
+| Work with employees | Q23 |
+| Work with documents | Q24 |
+| Use of technical means (org. measures) | Q26 |
+| Analysis of internal/external threats (org. measures) | Q26 |
+| Systematic control (org. measures) | Q26 |
+| Information-analytical activity | Q27 |
+| Org. measures are specific to each organization | Q28 |
+
+## Lec 4 — 75 terms, 56 questions
+
+| Term | Question |
+|---|---|
+| Technical-mathematical aspects | Q1 |
+| Condition: recording the signatures of creators | Q2 |
+| Condition: recording who has read it | Q34 |
+| Condition: recording unauthorized access | Q2 |
+| Condition: unnoticed modification is impossible | Q2 |
+| Condition: cryptography | Q2 |
+| Basic laws define concepts, objects, goals | Q35 |
+| Regulatory framework — a necessary condition | Q3 |
+| Foundations of the RK IS Concept | Q4 |
+| Law on State Secrets | Q36 |
+| Law on Combating Terrorism | Q8 |
+| Law on Electronic Digital Signature | Q4 |
+| Law on Countering Extremism | Q8 |
+| Decree No. 163 (2006) | Q5 |
+| The Concept — basis of unified state policy | Q37 |
+| State policy is open | Q6 |
+| Right to freely create, seek and receive information | Q38 |
+| Political factors | Q8 |
+| Formation of Kazakhstan's statehood | Q39 |
+| Domestic political crises | Q9 |
+| Military-political alliances | Q39 |
+| Cooperation with foreign countries in reforms | Q39 |
+| Economic factors | Q9 |
+| Expanding cooperation on infrastructure | Q40 |
+| Communication globalization | Q9 |
+| Lag in IT | Q9 |
+| Organizational-technical factors | Q8 |
+| Growth of information over open channels | Q10 |
+| Goals of IS of the RK | Q11 |
+| Tasks: improving legislation | Q12 |
+| Tasks: forecasting threats | Q12 |
+| Tasks: intelligence accessibility | Q41 |
+| Tasks: state policy | Q41 |
+| Tasks: legal regulation and coordination | Q41 |
+| Tasks: developing the IS system | Q41 |
+| Tasks: participation in global networks | Q41 |
+| Tasks: countering technical intelligence | Q12 |
+| Law 418-V | Q5 |
+| Decree 174 | Q5 |
+| Resolution 407 | Q5 |
+| Cybershield | Q14 |
+| Third modernization | Q16 |
+| Kazakhstan-2050 | Q17 |
+| Cybershield directions | Q18 |
+| Monitoring, incident response, emergencies | Q42 |
+| ISO/IEC 27000 series | Q19 |
+| ISMS | Q20 |
 | 27000 | Q19 |
 | 27001 | Q21 |
 | 27002 | Q21 |
@@ -274,523 +274,523 @@ Question numbers match the batch played with Order = "In order".
 | 27013 | Q24 |
 | BS 7799 | Q30 |
 | 17799 | Q31 |
-| ГОСТ Р ИСО/МЭК | Q30 |
+| GOST R ISO/IEC | Q30 |
 | 27021 | Q32 |
 | ISO 20000 | Q27 |
 | ISO 22301 | Q33 |
-| Специфические области (телеком, финансы, облака, энергетика, здравоохранение) | Q43 |
-| Стандарты по риск-менеджменту, аудиту | Q44 |
-| Хронология: Shell, DTI 1989, BSI-DISC 1993 | Q45 |
+| Specific areas (telecom, finance, cloud, energy, healthcare) | Q43 |
+| Standards on risk management, audit | Q44 |
+| Chronology: Shell, DTI 1989, BSI-DISC 1993 | Q45 |
 | 27001:2005 / 2013 | Q45 |
 | 17799:2000 | Q47 |
-| Группировка: базовые требования | Q49 |
-| Группировка: корпоративное управление | Q50 |
-| Группировка: кибербезопасность 27103 | Q50 |
-| Группировка: миграция 27023 | Q51 |
-| Группировка: интеграция 27031 | Q50 |
-| Группировка: процессы TR 27008 | Q54 |
-| Группировка: специфические области TR 27799 | Q55 |
-| Группировка: меры защиты 2703x | Q56 |
+| Grouping: basic requirements | Q49 |
+| Grouping: corporate governance | Q50 |
+| Grouping: cybersecurity 27103 | Q50 |
+| Grouping: migration 27023 | Q51 |
+| Grouping: integration 27031 | Q50 |
+| Grouping: processes TR 27008 | Q54 |
+| Grouping: specific areas TR 27799 | Q55 |
+| Grouping: protection measures 2703x | Q56 |
 
-## Лек 5 — 87 terms, 80 questions
+## Lec 5 — 87 terms, 80 questions
 
 | Term | Question |
 |---|---|
-| Сервис безопасности центральное | Q1 |
-| Превентивные / обнаружения / локализующие / выявление / восстановление | Q2 |
-| Аудит и контроль целостности помогают обнаружению | Q34 |
-| Активный аудит | Q54 |
-| Отказоустойчивость и безопасное восстановление | Q55 |
-| Управление — инфраструктурная роль | Q55 |
-| Идентификация | Q3 |
-| Аутентификация (проверка подлинности) | Q4 |
-| Примеры аутентификации | Q5 |
-| Авторизация | Q56 |
-| Авторизация vs аутентификация | Q7 |
-| Совмещение аутентификации и авторизации | Q57 |
-| Односторонняя/двусторонняя | Q8 |
-| Парольная — простота | Q10 |
-| Пароли самые слабые | Q11 |
-| Меры повышения надёжности паролей | Q13 |
-| Ограничение доступа к файлу паролей | Q58 |
-| Генераторы паролей | Q12 |
-| Многоразовые пароли | Q14 |
-| Одноразовые пароли | Q14 |
-| Kerberos MIT 1980-е | Q15 |
-| Биометрия | Q16 |
-| Физиологические | Q17 |
-| Поведенческие | Q18 |
-| Голос на стыке | Q19 |
-| Биометрический шаблон | Q20 |
-| Исходные данные не хранятся | Q59 |
-| Опасность биометрии | Q21 |
-| Цель управления доступом | Q22 |
-| Субъект — доступ — объект — результат | Q3 |
-| Логическое vs физическое управление доступом | Q23 |
-| Задача: управление доступом к производственной информации | Q60 |
-| Политика управления доступом | Q1 |
-| Запрещено всё, что явно не разрешено | Q24 |
-| Изменения в информационных метках | Q30 |
-| Правила, требующие одобрения администратора | Q61 |
+| Security services are central | Q1 |
+| Preventive / detection / localizing / identification / recovery | Q2 |
+| Audit and integrity control help detection | Q34 |
+| Active audit | Q54 |
+| Fault tolerance and secure recovery | Q55 |
+| Management — an infrastructure role | Q55 |
+| Identification | Q3 |
+| Authentication (verifying authenticity) | Q4 |
+| Examples of authentication | Q5 |
+| Authorization | Q56 |
+| Authorization vs authentication | Q7 |
+| Combining authentication and authorization | Q57 |
+| One-way / two-way | Q8 |
+| Password-based — simplicity | Q10 |
+| Passwords are the weakest | Q11 |
+| Measures to strengthen passwords | Q13 |
+| Restricting access to the password file | Q58 |
+| Password generators | Q12 |
+| Reusable passwords | Q14 |
+| One-time passwords | Q14 |
+| Kerberos, MIT, 1980s | Q15 |
+| Biometrics | Q16 |
+| Physiological | Q17 |
+| Behavioral | Q18 |
+| Voice is on the borderline | Q19 |
+| Biometric template | Q20 |
+| Raw data is not stored | Q59 |
+| Danger of biometrics | Q21 |
+| Goal of access control | Q22 |
+| Subject — access — object — result | Q3 |
+| Logical vs physical access control | Q23 |
+| Task: controlling access to production information | Q60 |
+| Access control policy | Q1 |
+| Everything not explicitly allowed is forbidden | Q24 |
+| Changes in information labels | Q30 |
+| Rules requiring administrator approval | Q61 |
 | DAC | Q25 |
-| Владелец устанавливает права | Q27 |
-| Суперпользователь | Q29 |
-| Передача прав другому субъекту | Q60 |
-| Свойство избирательности (внешнее правило) | Q62 |
-| Матрица доступа | Q28 |
-| Типы доступа: чтение, запись, исполнение | Q63 |
-| Условия: дата/время/контекст | Q64 |
-| «Что не разрешено, то запрещено» | Q65 |
+| The owner sets the rights | Q27 |
+| Superuser | Q29 |
+| Passing rights to another subject | Q60 |
+| Discretionary property (external rule) | Q62 |
+| Access matrix | Q28 |
+| Access types: read, write, execute | Q63 |
+| Conditions: date/time/context | Q64 |
+| "What is not allowed is forbidden" | Q65 |
 | Unix, Windows NT | Q29 |
 | MAC | Q25 |
-| Принудительный контроль | Q31 |
-| Метка критичности | Q20 |
-| Уровень прозрачности | Q32 |
-| Уровень безопасности (текущий) | Q66 |
-| Иерархическая структура меток | Q66 |
-| Простое условие защиты | Q33 |
-| Свойство * (property) — чтение вниз, запись вверх | Q67 |
-| Назначение мандатной политики | Q34 |
-| Функционирует на фоне избирательной | Q66 |
+| Mandatory control | Q31 |
+| Criticality label | Q20 |
+| Clearance level | Q32 |
+| Security level (current) | Q66 |
+| Hierarchical label structure | Q66 |
+| Simple security condition | Q33 |
+| *-property — read down, write up | Q67 |
+| Purpose of the mandatory policy | Q34 |
+| Works on top of the discretionary policy | Q66 |
 | FreeBSD | Q29 |
 | AppArmor | Q35 |
 | RBAC | Q25 |
-| RBAC не DAC и не MAC (особенности) | Q68 |
-| Пользователь и роль | Q37 |
+| RBAC is neither DAC nor MAC (features) | Q68 |
+| User and role | Q37 |
 | root | Q38 |
-| Достоинство RBAC | Q34 |
-| Порядок: набор полномочий роли, список ролей пользователя | Q69 |
-| Несколько ролей | Q40 |
+| Advantage of RBAC | Q34 |
+| Order: role's permission set, user's role list | Q69 |
+| Several roles | Q40 |
 | Active Directory, SELinux, Oracle | Q41 |
-| Белл–Лападула | Q42 |
+| Bell–LaPadula | Q42 |
 | MITRE 1975 | Q43 |
-| Метки от «особой важности» до «несекретный» | Q70 |
-| Харрисон–Руззо–Ульман | Q42 |
-| Биба | Q26 |
-| Кларк–Вилсон | Q30 |
+| Labels from "of special importance" to "unclassified" | Q70 |
+| Harrison–Ruzzo–Ullman | Q42 |
+| Biba | Q26 |
+| Clark–Wilson | Q30 |
 | CDI/UDI | Q48 |
 | IVP/TP | Q49 |
-| Девять правил | Q50 |
-| Правило C1 | Q71 |
-| Правило C2 | Q72 |
-| Правило E1 | Q73 |
-| Правило E2 | Q74 |
-| Правило C3 (разграничение обязанностей) | Q75 |
-| Правило E3 (аутентификация) | Q76 |
-| Правило C4 (журнал) | Q77 |
-| Правило C5 (UDI → CDI) | Q78 |
-| Правило E4 (уполномоченное лицо) | Q79 |
-| Биба: чтение вверх, запись вниз | Q52 |
-| Биба: доступы — модификация, чтение, выполнение, субъект к субъекту | Q80 |
-| Уровни целостности = достоверность | Q53 |
+| Nine rules | Q50 |
+| Rule C1 | Q71 |
+| Rule C2 | Q72 |
+| Rule E1 | Q73 |
+| Rule E2 | Q74 |
+| Rule C3 (separation of duties) | Q75 |
+| Rule E3 (authentication) | Q76 |
+| Rule C4 (log) | Q77 |
+| Rule C5 (UDI → CDI) | Q78 |
+| Rule E4 (authorized person) | Q79 |
+| Biba: read up, write down | Q52 |
+| Biba: accesses — modify, read, execute, subject to subject | Q80 |
+| Integrity levels = trustworthiness | Q53 |
 
-## Лек 6 — 72 terms, 61 questions
+## Lec 6 — 72 terms, 61 questions
 
 | Term | Question |
 |---|---|
-| Криптография — ровесница языка / письменность | Q47 |
-| Настоящая криптография (strong) | Q48 |
-| Крипто-методы основаны на секретной информации | Q49 |
-| Классическая криптография — ключ | Q1 |
-| Открытый ключ — два ключа | Q2 |
-| Гарантированная стойкость | Q3 |
-| Сертифицированные средства | Q4 |
-| Аппаратно или программно | Q50 |
-| Несколько однотипных алгоритмов нерационально | Q51 |
-| Общесистемные средства криптозащиты | Q51 |
-| Прозрачное шифрование дисков | Q5 |
-| Разделение ответственности операторов | Q52 |
-| Смена ключей — перешифрование | Q6 |
-| Криптология | Q7 |
-| Криптография и криптоанализ | Q8 |
-| Криптоаналитик | Q9 |
-| Допущение: противник знает алгоритм | Q10 |
-| Анализ на основе только шифртекста | Q11 |
-| Анализ на основе открытого текста | Q11 |
-| Выбранный открытый текст | Q11 |
-| Стратегии нарушителя — аутентичность | Q12 |
-| Подсистема криптографической защиты | Q12 |
-| ПАС ЦП | Q13 |
-| Имитозащита | Q53 |
-| Управление ключами — подсистема управления СЗИ | Q54 |
-| Угрозы ознакомления | Q16 |
-| Угрозы целостности | Q16 |
-| Маскарад | Q14 |
-| Повторная передача документа | Q55 |
-| Искажение полей (дата, номер) | Q55 |
-| Непризнание участия | Q15 |
-| Простая замена | Q18 |
-| Частотный анализ | Q19 |
-| Частоты букв О, П, Р | Q22 |
-| Атбаш | Q21 |
-| Цезарь | Q21 |
+| Cryptography is as old as language / writing | Q47 |
+| Real (strong) cryptography | Q48 |
+| Crypto methods rely on secret information | Q49 |
+| Classical cryptography — a key | Q1 |
+| Public key — two keys | Q2 |
+| Guaranteed strength | Q3 |
+| Certified tools | Q4 |
+| Hardware or software | Q50 |
+| Several similar algorithms is irrational | Q51 |
+| System-wide crypto protection tools | Q51 |
+| Transparent disk encryption | Q5 |
+| Separation of operator responsibilities | Q52 |
+| Key change — re-encryption | Q6 |
+| Cryptology | Q7 |
+| Cryptography and cryptanalysis | Q8 |
+| Cryptanalyst | Q9 |
+| Assumption: the adversary knows the algorithm | Q10 |
+| Ciphertext-only analysis | Q11 |
+| Known-plaintext analysis | Q11 |
+| Chosen plaintext | Q11 |
+| Intruder strategies — authenticity | Q12 |
+| Cryptographic protection subsystem | Q12 |
+| Digital signature hardware-software complex | Q13 |
+| Imitation protection (MAC) | Q53 |
+| Key management — part of the IS management subsystem | Q54 |
+| Threats of disclosure | Q16 |
+| Threats to integrity | Q16 |
+| Masquerade | Q14 |
+| Replay of a document | Q55 |
+| Field tampering (date, number) | Q55 |
+| Repudiation of participation | Q15 |
+| Simple substitution | Q18 |
+| Frequency analysis | Q19 |
+| Letter frequencies O, P, R | Q22 |
+| Atbash | Q21 |
+| Caesar | Q21 |
 | ROT13 | Q21 |
-| Замена буквы на число | Q26 |
-| Перестановка | Q18 |
-| Одинарная / множественная | Q28 |
-| Анаграмма | Q29 |
-| Скитала | Q21 |
-| Подстановочные шифры — альтернатива перестановке | Q18 |
-| n! ключей | Q31 |
-| Керкгоффс | Q32 |
-| Военная криптография | Q32 |
-| Гражданская война США, телеграф | Q33 |
-| Южане — три ключа | Q56 |
-| Требование: невзламываемая | Q34 |
-| Требование: не секретная система | Q34 |
-| Требование: ключ меняется | Q26 |
-| Требование: телеграф | Q34 |
-| Требование: портативная без персонала | Q34 |
-| Требование: простая | Q18 |
-| Плейфер, два квадрата | Q57 |
-| Диск Альберти | Q30 |
-| Первая мировая — радио | Q58 |
-| Шеннон | Q32 |
-| Теория связи в секретных системах | Q37 |
-| Котельников | Q32 |
-| Идеальный шифр | Q36 |
-| Стойкость шифра | Q39 |
-| Вычислительная стойкость | Q40 |
+| Replacing a letter with a number | Q26 |
+| Transposition | Q18 |
+| Single / multiple | Q28 |
+| Anagram | Q29 |
+| Scytale | Q21 |
+| Substitution ciphers — an alternative to transposition | Q18 |
+| n! keys | Q31 |
+| Kerckhoffs | Q32 |
+| Military cryptography | Q32 |
+| US Civil War, telegraph | Q33 |
+| Confederates — three keys | Q56 |
+| Requirement: unbreakable | Q34 |
+| Requirement: the system is not secret | Q34 |
+| Requirement: the key can be changed | Q26 |
+| Requirement: telegraph | Q34 |
+| Requirement: portable, no staff needed | Q34 |
+| Requirement: simple | Q18 |
+| Playfair, two-square | Q57 |
+| Alberti disk | Q30 |
+| World War I — radio | Q58 |
+| Shannon | Q32 |
+| Communication Theory of Secrecy Systems | Q37 |
+| Kotelnikov | Q32 |
+| Perfect cipher | Q36 |
+| Cipher strength | Q39 |
+| Computational security | Q40 |
 | 2^80 | Q41 |
-| Абсолютная стойкость | Q40 |
-| Доказуемая стойкость | Q40 |
-| Нестойкие: сдвиг, замена, Виженер | Q42 |
-| Стойкие: DES, AES, RSA, Эль-Гамаль | Q43 |
-| Практическая стойкость современных шифров | Q44 |
-| Формальное описание X, Y, K | Q59 |
+| Perfect (absolute) security | Q40 |
+| Provable security | Q40 |
+| Weak: shift, substitution, Vigenère | Q42 |
+| Strong: DES, AES, RSA, ElGamal | Q43 |
+| Practical strength of modern ciphers | Q44 |
+| Formal description X, Y, K | Q59 |
 | E_k, D_k | Q60 |
-| Таблица перестановок | Q61 |
+| Permutation table | Q61 |
 
-## Лек 7 — 69 terms, 53 questions
+## Lec 7 — 69 terms, 53 questions
 
 | Term | Question |
 |---|---|
-| Блочный шифр | Q1 |
-| Плейфер / два квадрата как блочные | Q42 |
-| Поточный шифр | Q1 |
-| Гамма (как Виженер/Вернам) | Q43 |
-| Уязвимость поточных | Q3 |
-| Лавинный эффект | Q4 |
-| Требование: двоичное представление | Q5 |
-| Требование: стойкость к ЭВМ | Q5 |
-| Энигма | Q6 |
-| Требование: короткий ключ | Q5 |
-| Требование: стандартизация | Q5 |
-| Требование: навязывание | Q5 |
-| Люцифер | Q6 |
-| Функция губки | Q7 |
-| Сеть Фейстеля | Q2 |
-| Хорст Фейстель | Q16 |
-| Раундовые ключи / развёртка | Q9 |
+| Block cipher | Q1 |
+| Playfair / two-square as block ciphers | Q42 |
+| Stream cipher | Q1 |
+| Keystream (like Vigenère/Vernam) | Q43 |
+| Vulnerability of stream ciphers | Q3 |
+| Avalanche effect | Q4 |
+| Requirement: binary representation | Q5 |
+| Requirement: resistance to computers | Q5 |
+| Enigma | Q6 |
+| Requirement: short key | Q5 |
+| Requirement: standardization | Q5 |
+| Requirement: imposition (forgery) resistance | Q5 |
+| Lucifer | Q6 |
+| Sponge function | Q7 |
+| Feistel network | Q2 |
+| Horst Feistel | Q16 |
+| Round keys / key schedule | Q9 |
 | DES 1977 | Q10 |
 | DES 64/56/16 | Q11 |
-| Начальная и конечная перестановки | Q12 |
-| Расширение 32→48 | Q13 |
-| S-блоки | Q13 |
-| P-блок | Q13 |
-| Шифры на Фейстеле (RC2, RC5, Blowfish, FEAL, CAST, TEA) | Q14 |
-| SP-сеть | Q15 |
+| Initial and final permutations | Q12 |
+| Expansion 32→48 | Q13 |
+| S-boxes | Q13 |
+| P-box | Q13 |
+| Feistel-based ciphers (RC2, RC5, Blowfish, FEAL, CAST, TEA) | Q14 |
+| SP network | Q15 |
 | 1971 | Q16 |
 | AES Rijndael | Q17 |
-| AES параметры | Q18 |
-| Конкурс AES | Q19 |
-| AES слои: сдвиг строк, перестановка столбцов | Q12 |
-| Магма | Q20 |
-| Кузнечик | Q20 |
-| Кузнечик параметры | Q18 |
-| Регистр сдвига над полем Галуа | Q44 |
-| Асимметричное шифрование | Q22 |
-| Ключевая пара | Q45 |
-| Открытый ключ — шифрование и проверка подписи | Q23 |
-| Закрытый ключ — расшифровка | Q45 |
-| Преимущество асимметрии | Q24 |
-| Стойкость зависит от длины ключа | Q18 |
+| AES parameters | Q18 |
+| AES competition | Q19 |
+| AES layers: shift rows, mix columns | Q12 |
+| Magma | Q20 |
+| Kuznyechik | Q20 |
+| Kuznyechik parameters | Q18 |
+| Shift register over a Galois field | Q44 |
+| Asymmetric encryption | Q22 |
+| Key pair | Q45 |
+| Public key — encryption and signature verification | Q23 |
+| Private key — decryption | Q45 |
+| Advantage of asymmetry | Q24 |
+| Strength depends on key length | Q18 |
 | SSH, OpenPGP, S/MIME, SSL/TLS | Q25 |
 | RSA | Q17 |
-| Факторизация | Q27 |
+| Factorization | Q27 |
 | 1024/2048 | Q28 |
-| ЭЦП — аналог ручной подписи | Q5 |
-| Свойства ЭЦП: подлинность | Q29 |
-| Свойства ЭЦП: уникальность | Q29 |
-| Свойства ЭЦП: целостность | Q29 |
-| Свойства ЭЦП: неотказуемость | Q29 |
-| Протокол с посредником | Q30 |
+| Digital signature — analogue of a handwritten signature | Q5 |
+| Digital signature properties: authenticity | Q29 |
+| Digital signature properties: uniqueness | Q29 |
+| Digital signature properties: integrity | Q29 |
+| Digital signature properties: non-repudiation | Q29 |
+| Protocol with an intermediary | Q30 |
 | Gen, Sign, Vrfy | Q31 |
-| RSA ЭЦП MIT 1977 | Q32 |
-| (E, N) открытый, D секретный | Q33 |
+| RSA digital signature, MIT 1977 | Q32 |
+| (E, N) public, D secret | Q33 |
 | N = p*q, f(N) | Q47 |
-| Подпись S = m^D mod N | Q34 |
-| Проверка S^E mod N = h(M) | Q35 |
-| E — идентификатор подписавшего | Q48 |
-| Хэш-функция | Q1 |
-| Итеративная схема / сжимающая функция | Q37 |
-| Расширение данных до кратной длины | Q49 |
-| Многопроходные алгоритмы | Q50 |
-| Доказуемо защищённая от коллизий | Q51 |
-| Свойства идеальной хэш-функции | Q38 |
+| Signature S = m^D mod N | Q34 |
+| Verification S^E mod N = h(M) | Q35 |
+| E — identifier of the signer | Q48 |
+| Hash function | Q1 |
+| Iterative scheme / compression function | Q37 |
+| Padding data to a multiple length | Q49 |
+| Multi-pass algorithms | Q50 |
+| Provably collision-resistant | Q51 |
+| Properties of an ideal hash function | Q38 |
 | 2^n | Q39 |
 | Cylink / CNMS | Q52 |
-| Диффи–Хеллман | Q40 |
-| Цифровой конверт | Q40 |
-| Эль-Гамаль подпись | Q41 |
-| Обобщённая схема хэш-функции (ключ, шифратор) | Q52 |
+| Diffie–Hellman | Q40 |
+| Digital envelope | Q40 |
+| ElGamal signature | Q41 |
+| Generalized hash function scheme (key, encryptor) | Q52 |
 
-## Лек 8 — 53 terms, 44 questions
+## Lec 8 — 53 terms, 44 questions
 
 | Term | Question |
 |---|---|
-| Крипто привлекает внимание | Q3 |
-| Стеганография — задача сокрытия факта | Q1 |
-| Извлечение решается криптографией | Q33 |
-| Определение стеганографии (искусство и наука) | Q34 |
-| Процесс вкрапления информации | Q34 |
-| Цель стеганографии | Q5 |
-| Стегосистема | Q6 |
-| Египет | Q7 |
-| Наскальные рисунки | Q35 |
-| Восковые дощечки | Q8 |
-| Геродот | Q9 |
-| Гистий | Q10 |
-| Молоко / химические реакции | Q10 |
-| Микрофотоснимки, проколы символов | Q36 |
-| Китай, шёлк | Q11 |
-| Инквизиция — совместное использование шифров и стеганографии | Q37 |
-| Тритемиус Steganographia 1499 | Q9 |
-| Чёрные кабинеты | Q13 |
-| Химики, невидимые чернила | Q14 |
-| Вудхулл и Тоунсенд 1779 | Q15 |
-| Русские революционеры, Куканов | Q16 |
-| Микроточки, Дагер, 1870 | Q17 |
-| Компьютерная стеганография | Q18 |
-| Неточности оцифровки, избыточность сигнала | Q19 |
-| Люцифер пример — Клиент готов | Q20 |
-| Компьютерная стеганография завтра — катализатор Интернет | Q32 |
-| Таблица: стеганография vs криптография | Q2 |
-| Гнёзда | Q38 |
-| Жмакин формула | Q12 |
-| Контейнер | Q22 |
-| Скрываемое сообщение (СС) | Q39 |
-| Стегоключ | Q6 |
-| Стегоконтейнер | Q24 |
-| Стегоканал | Q24 |
-| Классическая | Q18 |
-| Цифровая | Q26 |
-| Принципы стеганографии | Q29 |
-| Аутентичность и целостность файла | Q40 |
-| Свойства открытого файла сохраняются | Q40 |
-| Противнику известны методы | Q29 |
+| Crypto attracts attention | Q3 |
+| Steganography — the task of hiding the fact | Q1 |
+| Extraction is solved by cryptography | Q33 |
+| Definition of steganography (art and science) | Q34 |
+| Process of embedding information | Q34 |
+| Goal of steganography | Q5 |
+| Stegosystem | Q6 |
+| Egypt | Q7 |
+| Cave paintings | Q35 |
+| Wax tablets | Q8 |
+| Herodotus | Q9 |
+| Histiaeus | Q10 |
+| Milk / chemical reactions | Q10 |
+| Microphotographs, pricked characters | Q36 |
+| China, silk | Q11 |
+| Inquisition — combined use of ciphers and steganography | Q37 |
+| Trithemius, Steganographia 1499 | Q9 |
+| Black chambers | Q13 |
+| Chemists, invisible ink | Q14 |
+| Woodhull and Townsend 1779 | Q15 |
+| Russian revolutionaries, Kukanov | Q16 |
+| Microdots, Daguerre, 1870 | Q17 |
+| Computer steganography | Q18 |
+| Digitization inaccuracies, signal redundancy | Q19 |
+| Lucifer example — "The client is ready" | Q20 |
+| Computer steganography tomorrow — the Internet as a catalyst | Q32 |
+| Table: steganography vs cryptography | Q2 |
+| Nests | Q38 |
+| Zhmakin formula | Q12 |
+| Container | Q22 |
+| Hidden message (HM) | Q39 |
+| Stegokey | Q6 |
+| Stegocontainer | Q24 |
+| Stegochannel | Q24 |
+| Classical | Q18 |
+| Digital | Q26 |
+| Principles of steganography | Q29 |
+| Authenticity and integrity of the file | Q40 |
+| Properties of the open file are preserved | Q40 |
+| The adversary knows the methods | Q29 |
 | QuickStego | Q30 |
 | OpenStego | Q31 |
 | OpenPuff | Q31 |
 | Steghide | Q31 |
 | Stegsolve | Q31 |
-| Схема: анализатор формата | Q41 |
-| Схема: прекодер | Q41 |
-| Схема: стеганокодер | Q41 |
-| Схема: стеганодекодер | Q41 |
-| Схема: стегодетектор | Q42 |
-| Схема: конвертор формата | Q42 |
-| Схема: контейнер-оригинал / результат | Q43 |
-| Схема: канал скрытого обмена | Q44 |
+| Diagram: format analyzer | Q41 |
+| Diagram: precoder | Q41 |
+| Diagram: stegano-encoder | Q41 |
+| Diagram: stegano-decoder | Q41 |
+| Diagram: stego-detector | Q42 |
+| Diagram: format converter | Q42 |
+| Diagram: original container / result | Q43 |
+| Diagram: covert exchange channel | Q44 |
 
-## Лек 9 — 40 terms, 34 questions
-
-| Term | Question |
-|---|---|
-| Объект информатизации | Q1 |
-| Техническое средство обработки информации | Q2 |
-| СВТ, звуковоспроизводящие, тиражирование (МФУ) | Q30 |
-| ВТСС | Q1 |
-| Компоненты объекта СВТ | Q5 |
-| Техническая защита | Q6 |
-| Не только утечка, но и НСД | Q7 |
-| Объекты технической защиты | Q8 |
-| Утечка информации (общее) | Q9 |
-| Утечка в задачах ТЗИ — перенос к злоумышленнику | Q31 |
-| Канал утечки | Q10 |
-| Технический канал утечки | Q1 |
-| Три компонента ТКУ | Q12 |
-| Источники информации | Q3 |
-| Среда распространения (определение) | Q32 |
-| Направляющие линии | Q32 |
-| Приёмник: выбор, усиление, съём, преобразование | Q14 |
-| Три канала | Q15 |
-| Акустический источники | Q16 |
-| Акустические приёмники | Q17 |
-| Направленные микрофоны (трубочки) | Q17 |
-| Оптический — видовая информация | Q19 |
-| Отражающие и излучающие объекты | Q13 |
-| Оптоволокно | Q20 |
-| Спутники-шпионы, космос | Q20 |
-| Оптические приёмники | Q17 |
-| ПЭМИН | Q13 |
-| Носитель — ток и поле | Q23 |
-| Источники радиоэлектронного канала — передатчики | Q13 |
-| Перехват радио/электрических сигналов, радиолокация | Q33 |
-| Особенности радиоэлектронного канала | Q24 |
-| Жучки / радиозакладки | Q25 |
-| Электронные стетоскопы | Q26 |
-| ВЧ облучение закладок | Q34 |
-| ПЭМИ детектирование | Q34 |
-| Микрофонный эффект | Q27 |
-| Лазерный стетоскоп | Q28 |
-| Бинокли / перископы | Q29 |
-| Скрытая съёмка посетителем | Q29 |
-| Беспилотники | Q29 |
-
-## Лек 10 — 59 terms, 59 questions
+## Lec 9 — 40 terms, 34 questions
 
 | Term | Question |
 |---|---|
-| Программно-технические меры | Q1 |
-| Последний рубеж / сильнейший эшелон | Q46 |
-| Слабому нарушителю достаточно орг. мер | Q47 |
-| Направлены на объекты ИС, программы, каналы, услуги | Q3 |
-| Сервис безопасности | Q4 |
-| Список сервисов | Q5 |
-| Сервис управления СБИ | Q48 |
-| Деление по отношению к угрозам | Q6 |
-| Связь с жизненным циклом угрозы | Q49 |
-| Подсистемы из сервисов | Q50 |
-| Антивирусная защита — профилактика, диагностика, восстановление | Q7 |
-| Вирусы расширенно | Q8 |
-| Профилактика — проверка до загрузки | Q51 |
-| Восстановление «здоровья» — удаление или лечение | Q52 |
-| Расход ресурсов — не отключать | Q9 |
-| Угроза конфиденциальности (сбор данных) | Q10 |
-| Угроза целостности (искажение) | Q53 |
-| Угроза доступности (вымогатель) | Q11 |
+| Object of informatization | Q1 |
+| Technical means of information processing | Q2 |
+| Computer equipment, sound reproduction, copying (MFPs) | Q30 |
+| Auxiliary technical means and systems (ATMS) | Q1 |
+| Components of a computer equipment facility | Q5 |
+| Technical protection | Q6 |
+| Not only leakage but also unauthorized access | Q7 |
+| Objects of technical protection | Q8 |
+| Information leakage (general) | Q9 |
+| Leakage in technical protection — transfer to the attacker | Q31 |
+| Leakage channel | Q10 |
+| Technical leakage channel | Q1 |
+| Three components of a technical leakage channel | Q12 |
+| Information sources | Q3 |
+| Propagation medium (definition) | Q32 |
+| Guiding lines | Q32 |
+| Receiver: selection, amplification, pickup, conversion | Q14 |
+| Three channels | Q15 |
+| Acoustic sources | Q16 |
+| Acoustic receivers | Q17 |
+| Directional microphones (tubes) | Q17 |
+| Optical — visual information | Q19 |
+| Reflecting and emitting objects | Q13 |
+| Optical fiber | Q20 |
+| Spy satellites, space | Q20 |
+| Optical receivers | Q17 |
+| Side electromagnetic emanations and interference (TEMPEST) | Q13 |
+| Carrier — current and field | Q23 |
+| Sources of the radio-electronic channel — transmitters | Q13 |
+| Interception of radio/electrical signals, radar | Q33 |
+| Features of the radio-electronic channel | Q24 |
+| Bugs / radio implants | Q25 |
+| Electronic stethoscopes | Q26 |
+| HF irradiation of implants | Q34 |
+| Detection of electromagnetic emanations | Q34 |
+| Microphone effect | Q27 |
+| Laser stethoscope | Q28 |
+| Binoculars / periscopes | Q29 |
+| Covert filming by a visitor | Q29 |
+| Drones | Q29 |
+
+## Lec 10 — 59 terms, 59 questions
+
+| Term | Question |
+|---|---|
+| Software-technical measures | Q1 |
+| Last line / strongest echelon | Q46 |
+| Org. measures suffice against a weak intruder | Q47 |
+| Aimed at IS objects, programs, channels, services | Q3 |
+| Security service | Q4 |
+| List of services | Q5 |
+| IS system management service | Q48 |
+| Division with respect to threats | Q6 |
+| Link to the threat life cycle | Q49 |
+| Subsystems built from services | Q50 |
+| Antivirus protection — prevention, diagnosis, recovery | Q7 |
+| Viruses in the broad sense | Q8 |
+| Prevention — checking before loading | Q51 |
+| Restoring "health" — removal or repair | Q52 |
+| Resource consumption — do not disable | Q9 |
+| Threat to confidentiality (data collection) | Q10 |
+| Threat to integrity (distortion) | Q53 |
+| Threat to availability (ransomware) | Q11 |
 | Malware | Q12 |
 | Badware / crimeware | Q54 |
-| Определение вредоносных программ | Q55 |
-| Ботнет | Q13 |
-| Эксплойт | Q14 |
-| Бекдор | Q14 |
-| Вирус | Q16 |
-| Руткит | Q14 |
-| Сетевые черви | Q8 |
-| Трояны | Q8 |
+| Definition of malware | Q55 |
+| Botnet | Q13 |
+| Exploit | Q14 |
+| Backdoor | Q14 |
+| Virus | Q16 |
+| Rootkit | Q14 |
+| Network worms | Q8 |
+| Trojans | Q8 |
 | Ransomware | Q20 |
-| Сигнатурный анализ | Q21 |
-| Анализ поведения | Q21 |
-| Эмуляция | Q23 |
-| Виртуализация окружения | Q23 |
-| Эвристический анализ | Q21 |
-| Критерии выбора антивируса | Q25 |
-| Тесты лабораторий | Q26 |
-| Межсетевой экран | Q27 |
-| Игнорирование неавторизованных запросов | Q56 |
-| Регистрация информационных обменов | Q32 |
-| Брандмауэр — фильтрация по критериям | Q27 |
-| Внешние и внутренние | Q28 |
-| OSI уровни | Q28 |
-| Внутренние поддерживают несколько протоколов | Q57 |
-| Четыре типа МЭ | Q30 |
+| Signature analysis | Q21 |
+| Behavior analysis | Q21 |
+| Emulation | Q23 |
+| Environment virtualization | Q23 |
+| Heuristic analysis | Q21 |
+| Antivirus selection criteria | Q25 |
+| Laboratory tests | Q26 |
+| Firewall | Q27 |
+| Ignoring unauthorized requests | Q56 |
+| Registering information exchanges | Q32 |
+| Firewall — filtering by criteria | Q27 |
+| External and internal | Q28 |
+| OSI layers | Q28 |
+| Internal ones support several protocols | Q57 |
+| Four types of firewalls | Q30 |
 | DLP | Q33 |
-| Внутренний нарушитель | Q34 |
-| Второстепенные задачи DLP | Q35 |
-| Распознавание: формальные признаки / содержимое | Q36 |
-| Протоколирование | Q37 |
-| Аудит | Q38 |
-| Активный аудит | Q39 |
-| Задачи протоколирования | Q40 |
-| Слишком подробное протоколирование | Q41 |
-| События протоколирования | Q42 |
-| Записываемая информация | Q43 |
-| Выборочное протоколирование | Q58 |
-| Зависимость от других средств | Q44 |
-| Логическое управление доступом защищает регистрационную информацию | Q59 |
-| Распределённые системы — сложность | Q45 |
+| Insider | Q34 |
+| Secondary DLP tasks | Q35 |
+| Recognition: formal attributes / content | Q36 |
+| Logging | Q37 |
+| Audit | Q38 |
+| Active audit | Q39 |
+| Logging tasks | Q40 |
+| Overly detailed logging | Q41 |
+| Events to log | Q42 |
+| Information to record | Q43 |
+| Selective logging | Q58 |
+| Dependence on other tools | Q44 |
+| Logical access control protects log data | Q59 |
+| Distributed systems — complexity | Q45 |
 
-## Лек 11 — 62 terms, 51 questions
+## Lec 11 — 62 terms, 51 questions
 
 | Term | Question |
 |---|---|
-| Компьютерная сеть | Q1 |
-| Классификация сетей | Q2 |
+| Computer network | Q1 |
+| Network classification | Q2 |
 | LAN WAN MAN | Q3 |
-| Масштаб производственного подразделения | Q2 |
-| Способ управления | Q2 |
-| Топологии | Q4 |
-| Проблемы взаимодействия: согласование сигналов | Q44 |
-| Проблемы: доступ к среде, надёжность, маршрут | Q44 |
+| Scale of the production unit | Q2 |
+| Management method | Q2 |
+| Topologies | Q4 |
+| Interaction problems: signal matching | Q44 |
+| Problems: medium access, reliability, route | Q44 |
 | OSI | Q1 |
-| 7 уровней | Q5 |
-| Конец 1970-х, ISO | Q6 |
-| Прикладной | Q8 |
-| Представительский | Q7 |
-| Сеансовый | Q7 |
-| Транспортный | Q7 |
-| Сетевой | Q1 |
-| Канальный | Q7 |
-| Физический | Q8 |
-| Сообщение / пакет / кадр / сигнал | Q11 |
+| 7 layers | Q5 |
+| Late 1970s, ISO | Q6 |
+| Application | Q8 |
+| Presentation | Q7 |
+| Session | Q7 |
+| Transport | Q7 |
+| Network | Q1 |
+| Data link | Q7 |
+| Physical | Q8 |
+| Message / packet / frame / signal | Q11 |
 | TCP/IP | Q14 |
 | NetBEUI / NetBIOS | Q14 |
 | X.25 | Q16 |
 | XNS | Q14 |
 | IPX/SPX | Q14 |
 | DECnet / VAX / VMS | Q16 |
-| Набор протоколов OSI | Q45 |
-| Сетевая безопасность | Q18 |
-| Система сетевой безопасности (определение) | Q46 |
-| Элементы ЛВС | Q19 |
-| Рабочие станции наиболее доступны | Q20 |
-| Серверы — концентраторы | Q21 |
-| Коммуникационное оборудование — преобразование данных | Q19 |
-| Каналы связи — протяжённость | Q47 |
+| OSI protocol suite | Q45 |
+| Network security | Q18 |
+| Network security system (definition) | Q46 |
+| LAN elements | Q19 |
+| Workstations are the most accessible | Q20 |
+| Servers — concentrators | Q21 |
+| Communication equipment — data conversion | Q19 |
+| Communication channels — length | Q47 |
 | DoS | Q22 |
-| Ограниченные ресурсы | Q23 |
+| Limited resources | Q23 |
 | ICMP | Q24 |
 | ping | Q26 |
 | time exceeded / destination unreachable | Q25 |
 | TTL | Q48 |
-| Переполнение буфера | Q27 |
-| Конфиденциальность трафика | Q28 |
-| Вирусы-черви, Klez | Q29 |
-| Этапы атаки | Q30 |
+| Buffer overflow | Q27 |
+| Traffic confidentiality | Q28 |
+| Worm viruses, Klez | Q29 |
+| Attack stages | Q30 |
 | SYN Flood / Teardrop / UDP Bomb | Q31 |
-| ICMP-сканирование | Q32 |
-| TCP-сканирование | Q32 |
-| Межсетевой экран (система межсетевой защиты) | Q40 |
-| Стандартные требования МЭ | Q14 |
+| ICMP scanning | Q32 |
+| TCP scanning | Q32 |
+| Firewall (internetwork protection system) | Q40 |
+| Standard firewall requirements | Q14 |
 | SSH | Q26 |
 | SFTP | Q36 |
 | Honeypot | Q37 |
-| План защиты сети | Q38 |
-| 30% моделирование | Q39 |
-| Процесс моделирования угроз — команда | Q32 |
-| Средства сетевой безопасности | Q40 |
-| Сегментация | Q40 |
-| Поведенческая аналитика | Q49 |
-| Модель сетевой безопасности | Q41 |
+| Network protection plan | Q38 |
+| 30% threat modeling | Q39 |
+| Threat modeling process — team | Q32 |
+| Network security tools | Q40 |
+| Segmentation | Q40 |
+| Behavioral analytics | Q49 |
+| Network security model | Q41 |
 | TTP | Q17 |
-| Три задачи | Q43 |
-| OSI единицы: сообщение, пакет, кадр, сигнал | Q50 |
-| OSI: ПО, драйверы, оборудование | Q51 |
+| Three tasks | Q43 |
+| OSI units: message, packet, frame, signal | Q50 |
+| OSI: software, drivers, hardware | Q51 |
 
-## Лек 12 — 52 terms, 37 questions
+## Lec 12 — 52 terms, 37 questions
 
 | Term | Question |
 |---|---|
-| Безопасность БД | Q1 |
-| Типы контроля | Q2 |
-| Правило Андерсона | Q3 |
-| Виды СУБД | Q4 |
-| Защита базы данных (коллективные меры) | Q29 |
-| Меры: разделение БД и веб-серверов | Q5 |
-| Шифрование бэкапов | Q5 |
-| Обновления | Q5 |
-| Уровни управления ИБ для БД | Q6 |
-| Защита с использованием статистического метода | Q30 |
-| Уязвимости: разграничение прав | Q7 |
-| Уязвимости: удалённый доступ | Q31 |
-| Уязвимости: контроль целостности | Q31 |
-| Уязвимости: трояны в процедурах | Q7 |
-| Уязвимости: переполнение буфера | Q7 |
-| Уязвимости: плохие пароли | Q7 |
-| Уязвимости: настройки аутентификации | Q31 |
-| Нарушение целостности: причины | Q8 |
+| DB security | Q1 |
+| Types of controls | Q2 |
+| Anderson's Rule | Q3 |
+| Types of DBMS | Q4 |
+| Database protection (collective measures) | Q29 |
+| Measures: separating DB and web servers | Q5 |
+| Encrypting backups | Q5 |
+| Updates | Q5 |
+| Levels of IS management for DBs | Q6 |
+| Protection using a statistical method | Q30 |
+| Vulnerabilities: access rights assignment | Q7 |
+| Vulnerabilities: remote access | Q31 |
+| Vulnerabilities: integrity control | Q31 |
+| Vulnerabilities: Trojans in procedures | Q7 |
+| Vulnerabilities: buffer overflow | Q7 |
+| Vulnerabilities: bad passwords | Q7 |
+| Vulnerabilities: authentication settings | Q31 |
+| Integrity violation: causes | Q8 |
 | GRANT | Q9 |
 | REVOKE | Q9 |
 | WITH GRANT OPTION | Q11 |
@@ -802,91 +802,91 @@ Question numbers match the batch played with Order = "In order".
 | ALTER | Q10 |
 | INDEX | Q13 |
 | ALL | Q15 |
-| Многофакторная аутентификация | Q17 |
+| Multi-factor authentication | Q17 |
 | OTP | Q18 |
-| Голосовая верификация / токен | Q17 |
-| Решения: тестирование нагрузки, оптимизация, индексирование | Q29 |
-| Мониторинг трафика | Q19 |
+| Voice verification / token | Q17 |
+| Solutions: load testing, optimization, indexing | Q29 |
+| Traffic monitoring | Q19 |
 | RAID | Q17 |
-| Избирательные политики | Q33 |
-| Объект доступа | Q20 |
-| Субъект доступа | Q20 |
-| Методы доступа / права доступа | Q22 |
-| Чтение / запись / исполнение | Q34 |
+| Discretionary policies | Q33 |
+| Access object | Q20 |
+| Access subject | Q20 |
+| Access methods / access rights | Q22 |
+| Read / write / execute | Q34 |
 | SecurLogon | Q23 |
-| КриптоБД | Q23 |
-| КШД (ключи шифрования данных) | Q35 |
+| CryptoDB | Q23 |
+| DEKs (data encryption keys) | Q35 |
 | SSL/TLS Oracle Enterprise | Q36 |
-| Защита на уровне пользователей | Q25 |
-| Причины защиты на уровне пользователей | Q26 |
-| Рекомендации учётных записей | Q27 |
+| User-level protection | Q25 |
+| Reasons for user-level protection | Q26 |
+| Account recommendations | Q27 |
 | Windows Server 2003 | Q37 |
-| Физический доступ к серверу | Q28 |
+| Physical access to the server | Q28 |
 | DACL | Q28 |
-| Лишние службы | Q28 |
-| Другие базы данных не запускать | Q28 |
+| Unnecessary services | Q28 |
+| Do not run other databases | Q28 |
 
-## Лек 13 — 44 terms, 39 questions
+## Lec 13 — 44 terms, 39 questions
 
 | Term | Question |
 |---|---|
-| Социальная инженерия | Q1 |
-| Слабости человека | Q2 |
-| Личностные качества | Q3 |
-| Профессиональные качества | Q4 |
-| Ущерб десятки миллиардов | Q5 |
-| Кевин Митник | Q6 |
-| Братья Бадир | Q33 |
-| Архангел | Q33 |
-| Питер Фостер | Q6 |
-| Поймай меня, если сможешь | Q7 |
-| Фишинг | Q8 |
-| Претекстинг | Q8 |
-| Плечевой серфинг | Q8 |
-| Сбор данных из открытых источников | Q11 |
-| Кви про кво | Q8 |
-| Троянский конь / дорожное яблоко | Q9 |
-| Обратная социальная инженерия | Q9 |
-| Кардинг | Q10 |
-| Соцсети — изучение страницы жертвы | Q34 |
-| SMS-рассылки | Q35 |
-| Методы работы социального инженера | Q16 |
-| Этапы атаки | Q17 |
-| Тест на проникновение | Q18 |
-| Человек — самое уязвимое | Q2 |
-| Инструкции по работе с информацией | Q20 |
-| Регулярная смена прав доступа | Q36 |
-| Инструкции по общению | Q20 |
-| Третьи лица — служба безопасности | Q21 |
-| Повышение осведомлённости | Q20 |
-| Регламенты хранения и передачи данных | Q37 |
-| Цифровая криминалистика | Q1 |
-| Компьютерная криминалистика — синоним | Q27 |
-| Конец 1970-х — начало 1980-х | Q24 |
-| Национальная политика начала XXI века | Q24 |
-| Уголовные / гражданские суды | Q25 |
+| Social engineering | Q1 |
+| Human weaknesses | Q2 |
+| Personal qualities | Q3 |
+| Professional qualities | Q4 |
+| Damage of tens of billions | Q5 |
+| Kevin Mitnick | Q6 |
+| Badir brothers | Q33 |
+| Archangel | Q33 |
+| Peter Foster | Q6 |
+| Catch Me If You Can | Q7 |
+| Phishing | Q8 |
+| Pretexting | Q8 |
+| Shoulder surfing | Q8 |
+| Collecting data from open sources | Q11 |
+| Quid pro quo | Q8 |
+| Trojan horse / road apple | Q9 |
+| Reverse social engineering | Q9 |
+| Carding | Q10 |
+| Social networks — studying the victim's page | Q34 |
+| SMS messages | Q35 |
+| Social engineer's working methods | Q16 |
+| Attack stages | Q17 |
+| Penetration test | Q18 |
+| The human is the most vulnerable | Q2 |
+| Instructions for working with information | Q20 |
+| Regular rotation of access rights | Q36 |
+| Communication instructions | Q20 |
+| Third parties — security service | Q21 |
+| Raising awareness | Q20 |
+| Regulations for storing and passing data | Q37 |
+| Digital forensics | Q1 |
+| Computer forensics — synonym | Q27 |
+| Late 1970s — early 1980s | Q24 |
+| National policy in the early 21st century | Q24 |
+| Criminal / civil courts | Q25 |
 | eDiscovery | Q26 |
-| Частный сектор, корпоративные расследования | Q38 |
-| Подразделы | Q27 |
-| Процесс: изъятие, визуализация, анализ, отчёт | Q28 |
-| Применения: алиби, намерение, источники, подлинность | Q29 |
-| Ограничения законов (мониторинг сети, личные сообщения) | Q39 |
+| Private sector, corporate investigations | Q38 |
+| Subfields | Q27 |
+| Process: seizure, imaging, analysis, report | Q28 |
+| Uses: alibi, intent, sources, authenticity | Q29 |
+| Legal restrictions (network monitoring, personal messages) | Q39 |
 | PACE | Q30 |
 | IOCE | Q31 |
-| Федеральные правила доказывания | Q32 |
+| Federal Rules of Evidence | Q32 |
 
-## Лек 14 — 44 terms, 22 questions
+## Lec 14 — 44 terms, 22 questions
 
 | Term | Question |
 |---|---|
-| Сайт — часть инфраструктуры, репутация | Q1 |
-| Потеря данных клиентов | Q1 |
-| Взлом информационной среды | Q2 |
-| Взлом системы управления порталом | Q2 |
-| Взлом сторонних веб-приложений | Q2 |
-| Минимальный уровень | Q3 |
-| Средний уровень | Q3 |
-| Высокий уровень | Q3 |
+| Website — part of infrastructure, reputation | Q1 |
+| Loss of customer data | Q1 |
+| Hacking of the information environment | Q2 |
+| Hacking of the portal management system | Q2 |
+| Hacking of third-party web applications | Q2 |
+| Minimal level | Q3 |
+| Medium level | Q3 |
+| High level | Q3 |
 | Insufficient Authentication | Q6 |
 | Weak Password Recovery | Q6 |
 | Credential/Session Prediction | Q7 |
@@ -910,42 +910,42 @@ Question numbers match the batch played with Order = "In order".
 | Denial of Service | Q11 |
 | Insufficient Anti-automation | Q11 |
 | Insufficient Process Validation | Q11 |
-| Защита сайта: мониторинг | Q13 |
-| Аудит у разработчиков | Q13 |
-| Политика студии дизайна | Q13 |
+| Website protection: monitoring | Q13 |
+| Audit from developers | Q13 |
+| Design studio's policy | Q13 |
 | 72% | Q14 |
-| Задачи аудита | Q15 |
-| Методы аудита как у злоумышленника | Q16 |
+| Audit tasks | Q15 |
+| Audit methods like an attacker's | Q16 |
 | google dork | Q17 |
-| Почтовые адреса, вакансии | Q17 |
-| Кэш поисковиков, сканирование портов | Q17 |
+| Email addresses, job postings | Q17 |
+| Search engine cache, port scanning | Q17 |
 | IDS/IPS/AntiDDoS/WAF | Q18 |
-| Сканеры (wat и др.) | Q22 |
+| Scanners (wat, etc.) | Q22 |
 | dirbuster | Q19 |
 | Burp Suite | Q19 |
 
-## Лек 15 — 60 terms, 46 questions
+## Lec 15 — 60 terms, 46 questions
 
 | Term | Question |
 |---|---|
-| Управление рисками — циклический процесс | Q1 |
-| Выделение уязвимых мест и оценка затрат | Q30 |
-| Цель — адекватная защита активов | Q2 |
-| Модель угроз и нарушителя | Q3 |
-| Риск | Q4 |
-| Риск ИБ | Q5 |
-| Карта рисков | Q6 |
-| ФСТЭК | Q7 |
-| Перечень уязвимостей и мер | Q6 |
-| Область оценки, бизнес-процессы | Q31 |
-| Привлечение экспертов из подразделений | Q31 |
-| Экспресс-оценка без сотрудников ИБ | Q31 |
-| Ландшафт: размытие периметра | Q8 |
-| Ландшафт: экспоненциальные технологии | Q8 |
-| Ландшафт: ИИ (чат-боты) | Q8 |
-| Ландшафт: изменение облика бизнеса | Q8 |
-| Ландшафт: IoT | Q8 |
-| Ландшафт: мобильные устройства | Q8 |
+| Risk management — a cyclical process | Q1 |
+| Identifying weak points and estimating costs | Q30 |
+| Goal — adequate asset protection | Q2 |
+| Threat and intruder model | Q3 |
+| Risk | Q4 |
+| IS risk | Q5 |
+| Risk map | Q6 |
+| FSTEC | Q7 |
+| List of vulnerabilities and measures | Q6 |
+| Assessment scope, business processes | Q31 |
+| Involving experts from departments | Q31 |
+| Quick assessment without IS staff | Q31 |
+| Landscape: blurring perimeter | Q8 |
+| Landscape: exponential technologies | Q8 |
+| Landscape: AI (chatbots) | Q8 |
+| Landscape: changing face of business | Q8 |
+| Landscape: IoT | Q8 |
+| Landscape: mobile devices | Q8 |
 | Coras | Q32 |
 | CRAMM | Q9 |
 | PRISM | Q32 |
@@ -959,35 +959,35 @@ Question numbers match the batch played with Order = "In order".
 | Spanning Tree Analysis | Q33 |
 | ENISA | Q33 |
 | Harmonized TRA | Q33 |
-| РС БР ИББС-2.2 | Q33 |
-| Пример: вирус | Q13 |
-| Пример: хакер | Q14 |
-| Пример: пользователи | Q13 |
-| Этапы менеджмента | Q16 |
-| IRM-группа | Q34 |
-| Реагирование: уход, минимизация, перенос, принятие | Q17 |
-| Мероприятия: защитные меры, отказ, страхование, обучение | Q35 |
-| Регулярная оценка и мониторинг | Q36 |
-| $232 млрд, 11% | Q19 |
-| Рост 11% в год | Q37 |
-| Карта карьеры: СБ, ИТ, ИБ, разработка/внедрение СЗИ, консалтинг | Q38 |
-| Зарплаты по опыту | Q39 |
+| RS BR IBBS-2.2 | Q33 |
+| Example: virus | Q13 |
+| Example: hacker | Q14 |
+| Example: users | Q13 |
+| Management stages | Q16 |
+| IRM team | Q34 |
+| Response: avoid, mitigate, transfer, accept | Q17 |
+| Activities: safeguards, abandoning, insurance, training | Q35 |
+| Regular assessment and monitoring | Q36 |
+| $232 billion, 11% | Q19 |
+| Growth of 11% per year | Q37 |
+| Career map: security service, IT, IS, developing/deploying IS systems, consulting | Q38 |
+| Salaries by experience | Q39 |
 | SuperJob 2016 | Q20 |
-| Темы работодателей: регламенты и политики, проектирование систем | Q41 |
+| Employer topics: regulations and policies, system design | Q41 |
 | CISSP / CISM / CISA / CRISC | Q21 |
 | Microsoft / Cisco / CEH / OSCP | Q22 |
-| Практика / волонтёрство | Q23 |
-| Английский язык | Q23 |
-| Анти-фрод аналитик | Q24 |
-| Реверс-инжиниринг | Q25 |
+| Internships / volunteering | Q23 |
+| English language | Q23 |
+| Anti-fraud analyst | Q24 |
+| Reverse engineering | Q25 |
 | OWASP Top 10, SANS Top-25 | Q29 |
-| Разработчик СЗИ (CCD, AWS, Azure) | Q42 |
-| Форензика | Q24 |
-| Пентестер | Q24 |
-| Пентестер — знание ОС, сетей | Q43 |
-| Карта: выпускник | Q44 |
-| Карта: 1-2 года | Q28 |
-| Карта: 2-5 лет | Q44 |
+| IS system developer (CCD, AWS, Azure) | Q42 |
+| Forensics | Q24 |
+| Pentester | Q24 |
+| Pentester — knowledge of OSes, networks | Q43 |
+| Map: graduate | Q44 |
+| Map: 1–2 years | Q28 |
+| Map: 2–5 years | Q44 |
 
 ## EN 1 — 65 terms, 50 questions
 
@@ -1372,7 +1372,7 @@ Question numbers match the batch played with Order = "In order".
 | Lucifer example | Q16 |
 | Zhmakin formula | Q17 |
 | Container | Q18 |
-| Hidden message (СС) | Q11 |
+| Hidden message (HM) | Q11 |
 | Stegokey | Q5 |
 | Stegocontainer | Q17 |
 | Stegochannel | Q20 |
