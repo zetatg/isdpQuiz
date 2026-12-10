@@ -1,7 +1,7 @@
 # Term coverage checklist
 
-Every term, definition, fact and figure label from each lecture (text and every slide/page image), with the question that covers it.
-Total: 1282 terms checked, 0 missing.
+Every term, definition, fact and figure label from each lecture (text and every slide/page image) and each lab report, with the question that covers it.
+Total: 1464 terms checked, 0 missing.
 Question numbers match the batch played with Order = "In order".
 
 ## Lec 1 — 93 terms, 63 questions
@@ -1390,3 +1390,220 @@ Question numbers match the batch played with Order = "In order".
 | Steghide | Q31 |
 | Areas of application | Q36 |
 | Copy protection | Q36 |
+
+## Lab 1 — 23 terms, 30 questions
+
+| Term | Question |
+|---|---|
+| Objective | Q1 |
+| Information security | Q2 |
+| Threat | Q3 |
+| Vulnerability | Q4 |
+| Risk | Q5 |
+| Confidentiality | Q6 |
+| Integrity | Q7 |
+| Availability | Q8 |
+| Phishing scenario | Q9 |
+| Weak password | Q11 |
+| Malware on university computer | Q13 |
+| Unauthorized access to student database | Q15 |
+| Accidental deletion | Q16 |
+| CIA example — grades | Q19 |
+| CIA example — bank transfer | Q20 |
+| CIA example — online exam | Q21 |
+| Recommendations | Q24 |
+| Threat vs vulnerability | Q25 |
+| Confidentiality violated | Q26 |
+| Strong passwords | Q27 |
+| Protect personal information | Q28 |
+| Why IS is important | Q30 |
+| Human factor | Q29 |
+
+## Lab 2 — 25 terms, 33 questions
+
+| Term | Question |
+|---|---|
+| Identification | Q1 |
+| Identifier alone | Q2 |
+| Authentication | Q3 |
+| Authorization | Q4 |
+| Access control | Q6 |
+| Authentication factor | Q7 |
+| Factor categories | Q8 |
+| MFA | Q9 |
+| MFA limits | Q10 |
+| Least privilege | Q11 |
+| Stage questions | Q12 |
+| Campus Equipment Booking System | Q15 |
+| Roles | Q16 |
+| Equipment Officer | Q16 |
+| Department Coordinator | Q19 |
+| System Administrator | Q20 |
+| Protected resources | Q21 |
+| Access control matrix | Q22 |
+| Audit logs | Q25 |
+| Situation 1 | Q26 |
+| Situation 2 | Q28 |
+| Situation 3 | Q29 |
+| Situation 4 | Q30 |
+| Passkeys | Q31 |
+| Situation 5 | Q32 |
+
+## Lab 3 — 20 terms, 31 questions
+
+| Term | Question |
+|---|---|
+| Cryptography | Q1 |
+| Cryptanalysis | Q2 |
+| Plaintext | Q3 |
+| Ciphertext | Q4 |
+| Encryption key | Q5 |
+| Symmetric | Q6 |
+| Asymmetric | Q8 |
+| Caesar formula | Q10 |
+| Key k = 7 | Q12 |
+| Caesar ciphertext | Q15 |
+| Vigenère formula | Q18 |
+| SHIELD | Q19 |
+| Vigenère ciphertext | Q15 |
+| Mono vs polyalphabetic | Q24 |
+| Brute force / frequency | Q25 |
+| Kasiski / IoC | Q27 |
+| Classical ciphers today | Q28 |
+| AES, DES | Q29 |
+| RSA | Q30 |
+| Two ways crypto protects | Q31 |
+
+## Lab 4 — 23 terms, 30 questions
+
+| Term | Question |
+|---|---|
+| Steganography | Q1 |
+| Greek origin | Q2 |
+| Cover file | Q3 |
+| Payload | Q5 |
+| Stego file | Q7 |
+| Quality | Q8 |
+| Crypto vs stego | Q9 |
+| Carriers | Q10 |
+| Images most often | Q11 |
+| LSB | Q12 |
+| 100 → 101 | Q14 |
+| Difference 1/255 | Q13 |
+| Recovery | Q17 |
+| Compression destroys | Q18 |
+| Advantages | Q19 |
+| Limitations | Q20 |
+| Audio steganography | Q21 |
+| Whitespace | Q23 |
+| Observer detects | Q26 |
+| Combining | Q27 |
+| Legitimate uses | Q28 |
+| Misuse | Q29 |
+| Not security | Q30 |
+
+## Lab 5 — 29 terms, 35 questions
+
+| Term | Question |
+|---|---|
+| CyLab | Q1 |
+| picoCTF origin | Q3 |
+| 13 challenges, 4 modules | Q2 |
+| Flag format | Q4 |
+| exiftool | Q5 |
+| zsteg | Q5 |
+| steghide | Q6 |
+| tshark | Q5 |
+| Sleuth Kit mmls/fls/icat | Q9 |
+| netcat | Q10 |
+| Metadata / Base64 | Q10 |
+| Appended data | Q11 |
+| SVG text | Q15 |
+| Partition length 202752 | Q16 |
+| srch_strings | Q18 |
+| Inode 18291 | Q16 |
+| Offset -o | Q13 |
+| Offset 360448 | Q16 |
+| Deleted entry | Q14 |
+| Extension spoofing | Q23 |
+| Magic bytes | Q24 |
+| b1,rgb,lsb,xy | Q25 |
+| pico vs academy | Q3 |
+| ROT13 | Q29 |
+| tr command | Q30 |
+| TFTP | Q11 |
+| DUEDILIGENCE | Q32 |
+| picture3.bmp | Q33 |
+| Lessons | Q35 |
+
+## Lab 6 — 37 terms, 43 questions
+
+| Term | Question |
+|---|---|
+| Network security definition | Q38 |
+| Goals | Q39 |
+| Firewall | Q2 |
+| VPN | Q3 |
+| IDS vs IPS | Q4 |
+| Firewall vs IDS | Q5 |
+| TCP | Q6 |
+| UDP | Q7 |
+| Encryption importance | Q8 |
+| MITM | Q9 |
+| DoS | Q11 |
+| Packet sniffing | Q12 |
+| Unauthorized access | Q40 |
+| netstat -an | Q13 |
+| LISTENING vs ESTABLISHED | Q15 |
+| Unused ports | Q16 |
+| Port 445 | Q17 |
+| 127.0.0.1 | Q18 |
+| Port 443 | Q20 |
+| DNS purpose | Q21 |
+| Non-authoritative | Q22 |
+| DNS spoofing | Q23 |
+| DNS spoofing protection | Q25 |
+| SYN filter | Q26 |
+| Three-way handshake | Q6 |
+| SYN not attack | Q29 |
+| SYN flood | Q29 |
+| QUIC | Q31 |
+| DNS filter | Q32 |
+| DNS traffic usefulness | Q43 |
+| IPs and ports importance | Q41 |
+| Port numbers | Q42 |
+| Unfamiliar IP | Q33 |
+| HTTP vs HTTPS | Q34 |
+| Brute force scenario | Q35 |
+| Protection mechanisms | Q36 |
+| Investigation | Q37 |
+
+## Lab 7 — 25 terms, 25 questions
+
+| Term | Question |
+|---|---|
+| Definition | Q1 |
+| Pretended identities | Q2 |
+| Twitter 2020 | Q3 |
+| 130 accounts | Q4 |
+| Bitcoin scam | Q5 |
+| Ubiquiti $46.7M | Q6 |
+| BEC | Q7 |
+| Authority and urgency | Q8 |
+| Scattered Spider | Q9 |
+| LinkedIn / help desk | Q10 |
+| ALPHV | Q11 |
+| $100 million | Q12 |
+| Help desk failure | Q13 |
+| Café story PIN | Q14 |
+| Distraction | Q15 |
+| Paul Wilson | Q16 |
+| Signs | Q17 |
+| PIN/password requests | Q18 |
+| Inconsistencies | Q19 |
+| University measures | Q20 |
+| Help desk verification | Q21 |
+| Out-of-band payment verification | Q7 |
+| Organizational procedures | Q23 |
+| SPF/DKIM/DMARC | Q24 |
+| Physical security | Q25 |
